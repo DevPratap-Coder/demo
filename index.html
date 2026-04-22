@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Visvesvaraya Bhawan Hostel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <h1>Visvesvaraya Bhawan (H-10)</h1>
+        <ul>
+            <li><a href="#overview">Overview</a></li>
+            <li><a href="#fees">Fees</a></li>
+            <li><a href="#leave">Leave</a></li>
+            <li><a href="#location">Location</a></li>
+            <li><a href="#login">Login</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="overlay">
+        <h2>NIT Kurukshetra Hostel Portal</h2>
+        <p>Largest Hostel with 1126 Students</p>
+    </div>
+</section>
+
+<section id="overview">
+    <h2>Hostel Overview</h2>
+    <p>
+        Visvesvaraya Bhawan (H-10) is the largest hostel of NIT Kurukshetra,
+        accommodating 1126 students.
+    </p>
+
+    <div class="features">
+        <div>Dining Hall</div>
+        <div>Gym</div>
+        <div>Sports Area</div>
+        <div>Wi-Fi</div>
+        <div>24/7 Water Supply</div>
+        <div>Security</div>
+        <div>Near Academic Buildings</div>
+        <div>Medical Center Nearby</div>
+    </div>
+</section>
+
+<section id="fees">
+    <h2>Hostel Fees</h2>
+    <table>
+        <tr>
+            <th>Type</th>
+            <th>Fee</th>
+        </tr>
+        <tr>
+            <td>Single Room</td>
+            <td>₹30000</td>
+        </tr>
+        <tr>
+            <td>Double Sharing</td>
+            <td>₹25000</td>
+        </tr>
+        <tr>
+            <td>Mess Fee</td>
+            <td>₹20000</td>
+        </tr>
+    </table>
+</section>
+
+<section id="leave">
+    <h2>Leave Application Form</h2>
+
+    <form id="leaveForm">
+        <input type="text" placeholder="Student Name" required>
+        <input type="text" placeholder="Student Id" required>
+        <input type="email" placeholder="Email Id" required>
+
+        <label>Year of Graduation</label>
+        <select>
+            <option>2024</option>
+            <option>2025</option>
+            <option>2026</option>
+            <option>2027</option>
+        </select>
+
+        <label>Leave Start Date</label>
+        <input type="date" required>
+
+        <label>Reason</label>
+        <div class="radio-group">
+            <label><input type="radio" name="reason"> Medical</label>
+            <label><input type="radio" name="reason"> Urgent</label>
+            <label><input type="radio" name="reason"> Marriage</label>
+            <label><input type="radio" name="reason"> Other</label>
+        </div>
+
+        <label>Location</label>
+        <select>
+            <option>Chandigarh</option>
+            <option>Amritsar</option>
+            <option>Shimla</option>
+            <option>Suratgarh</option>
+            <option>Other</option>
+        </select>
+
+        <label>Leave End Date</label>
+        <input type="date">
+
+        <textarea placeholder="Reason Details"></textarea>
+
+        <input type="text" placeholder="First Name">
+        <input type="text" placeholder="Last Name">
+
+        <div class="buttons">
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </div>
+    </form>
+</section>
+
+<section id="location">
+    <h2>Hostel Location - NIT Kurukshetra</h2>
+    <p>Visvesvaraya Bhawan (H-10), National Institute of Technology Kurukshetra, Haryana</p>
+
+    <iframe
+        src="https://maps.google.com/maps?q=National%20Institute%20of%20Technology%20Kurukshetra%20Hostel&t=&z=16&ie=UTF8&iwloc=&output=embed"
+        loading="lazy"
+        allowfullscreen>
+    </iframe>
+</section>
+
+<section id="login">
+    <h2>Student Login</h2>
+
+    <form id="loginForm">
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 NIT Kurukshetra Hostel Portal</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
